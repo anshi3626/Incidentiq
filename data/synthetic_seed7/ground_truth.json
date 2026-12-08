@@ -1,0 +1,596 @@
+[
+  {
+    "case_id": "INC-001",
+    "scenario": "brute_force",
+    "expected_classification": "Brute Force",
+    "victim_user": "synuser004",
+    "victim_host": "WS-SYN-005",
+    "malicious_event_ids": [
+      "EVT-002108",
+      "EVT-002109",
+      "EVT-002110",
+      "EVT-002111",
+      "EVT-002112",
+      "EVT-002113",
+      "EVT-002114",
+      "EVT-002115",
+      "EVT-002116",
+      "EVT-002117",
+      "EVT-002118",
+      "EVT-002119",
+      "EVT-002120",
+      "EVT-002121",
+      "EVT-002122",
+      "EVT-002123",
+      "EVT-002124",
+      "EVT-002125",
+      "EVT-002126",
+      "EVT-002127",
+      "EVT-002128",
+      "EVT-002129",
+      "EVT-002130",
+      "EVT-002131",
+      "EVT-002132",
+      "EVT-002133",
+      "EVT-002134",
+      "EVT-002135",
+      "EVT-002136",
+      "EVT-002137",
+      "EVT-002138",
+      "EVT-002139",
+      "EVT-002140",
+      "EVT-002141",
+      "EVT-002142",
+      "EVT-002143",
+      "EVT-002144",
+      "EVT-002145",
+      "EVT-002146",
+      "EVT-002147",
+      "EVT-002148",
+      "EVT-002149",
+      "EVT-002150",
+      "EVT-002151",
+      "EVT-002152",
+      "EVT-002153",
+      "EVT-002154",
+      "EVT-002155",
+      "EVT-002156",
+      "EVT-002157",
+      "EVT-002158",
+      "EVT-002159",
+      "EVT-002160",
+      "EVT-002161",
+      "EVT-002162",
+      "EVT-002163",
+      "EVT-002164",
+      "EVT-002165",
+      "EVT-002166",
+      "EVT-002167",
+      "EVT-002168",
+      "EVT-002169",
+      "EVT-002170",
+      "EVT-002171",
+      "EVT-002172",
+      "EVT-002173",
+      "EVT-002174"
+    ],
+    "first_malicious_timestamp": "2026-11-11T04:25:08Z",
+    "last_malicious_timestamp": "2026-11-11T04:38:55Z",
+    "expected_external_ips": [
+      "203.0.113.168"
+    ],
+    "expected_domains": [],
+    "expected_file_hashes": [],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-002",
+    "scenario": "brute_force",
+    "expected_classification": "Brute Force",
+    "victim_user": "synuser043",
+    "victim_host": "WS-SYN-036",
+    "malicious_event_ids": [
+      "EVT-002966",
+      "EVT-002967",
+      "EVT-002968",
+      "EVT-002969",
+      "EVT-002970",
+      "EVT-002971",
+      "EVT-002972",
+      "EVT-002973",
+      "EVT-002974",
+      "EVT-002975",
+      "EVT-002976",
+      "EVT-002977",
+      "EVT-002978",
+      "EVT-002979",
+      "EVT-002980",
+      "EVT-002981",
+      "EVT-002982",
+      "EVT-002983",
+      "EVT-002984",
+      "EVT-002985",
+      "EVT-002986",
+      "EVT-002987",
+      "EVT-002988",
+      "EVT-002989",
+      "EVT-002990",
+      "EVT-002991",
+      "EVT-002992",
+      "EVT-002994",
+      "EVT-002995",
+      "EVT-002996",
+      "EVT-002997",
+      "EVT-002998",
+      "EVT-002999",
+      "EVT-003000",
+      "EVT-003001",
+      "EVT-003002",
+      "EVT-003003",
+      "EVT-003004",
+      "EVT-003005",
+      "EVT-003006",
+      "EVT-003007",
+      "EVT-003008",
+      "EVT-003009",
+      "EVT-003010",
+      "EVT-003011"
+    ],
+    "first_malicious_timestamp": "2026-11-14T03:50:07Z",
+    "last_malicious_timestamp": "2026-11-14T03:59:45Z",
+    "expected_external_ips": [
+      "203.0.113.103"
+    ],
+    "expected_domains": [],
+    "expected_file_hashes": [],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-003",
+    "scenario": "suspicious_login",
+    "expected_classification": "Unauthorized Access",
+    "victim_user": "synuser012",
+    "victim_host": "WS-SYN-029",
+    "malicious_event_ids": [
+      "EVT-000490",
+      "EVT-000491",
+      "EVT-000494",
+      "EVT-000496"
+    ],
+    "first_malicious_timestamp": "2026-11-03T21:32:00Z",
+    "last_malicious_timestamp": "2026-11-03T21:40:00Z",
+    "expected_external_ips": [
+      "203.0.113.102"
+    ],
+    "expected_domains": [],
+    "expected_file_hashes": [],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-004",
+    "scenario": "suspicious_login",
+    "expected_classification": "Unauthorized Access",
+    "victim_user": "synuser008",
+    "victim_host": "WS-SYN-033",
+    "malicious_event_ids": [
+      "EVT-001129",
+      "EVT-001131",
+      "EVT-001134",
+      "EVT-001138"
+    ],
+    "first_malicious_timestamp": "2026-11-08T17:36:00Z",
+    "last_malicious_timestamp": "2026-11-08T17:44:00Z",
+    "expected_external_ips": [
+      "203.0.113.180"
+    ],
+    "expected_domains": [],
+    "expected_file_hashes": [],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-005",
+    "scenario": "malware_detection",
+    "expected_classification": "Malware",
+    "victim_user": "synuser059",
+    "victim_host": "WS-SYN-005",
+    "malicious_event_ids": [
+      "EVT-003626",
+      "EVT-003627",
+      "EVT-003629"
+    ],
+    "first_malicious_timestamp": "2026-11-16T16:49:00Z",
+    "last_malicious_timestamp": "2026-11-16T16:54:00Z",
+    "expected_external_ips": [],
+    "expected_domains": [],
+    "expected_file_hashes": [
+      "397167455fcaab73d440a0d91156226914a75cc4b853b3d33a8e23eea99ab19f",
+      "44790ab2bd3e0d554fc9129317ef67cfb36db9a066a1d34a9ede791c6cd53e9a"
+    ],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-006",
+    "scenario": "malware_detection",
+    "expected_classification": "Malware",
+    "victim_user": "synuser017",
+    "victim_host": "WS-SYN-016",
+    "malicious_event_ids": [
+      "EVT-002505",
+      "EVT-002507",
+      "EVT-002510"
+    ],
+    "first_malicious_timestamp": "2026-11-13T05:55:00Z",
+    "last_malicious_timestamp": "2026-11-13T06:00:00Z",
+    "expected_external_ips": [],
+    "expected_domains": [],
+    "expected_file_hashes": [
+      "147b5a16b91988b96aff8c58f11f521232bab688c8206c2f0aaba2e1a425b128",
+      "448941b4b432b248a75f23f5775bf59adb8cba1a1d251984d3b17c3dceef5a1b"
+    ],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-007",
+    "scenario": "privilege_escalation",
+    "expected_classification": "Privilege Escalation",
+    "victim_user": "synuser049",
+    "victim_host": "WS-SYN-001",
+    "malicious_event_ids": [
+      "EVT-003015",
+      "EVT-003016",
+      "EVT-003020",
+      "EVT-003021"
+    ],
+    "first_malicious_timestamp": "2026-11-14T04:15:00Z",
+    "last_malicious_timestamp": "2026-11-14T04:23:00Z",
+    "expected_external_ips": [],
+    "expected_domains": [],
+    "expected_file_hashes": [],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-008",
+    "scenario": "privilege_escalation",
+    "expected_classification": "Privilege Escalation",
+    "victim_user": "synuser029",
+    "victim_host": "WS-SYN-029",
+    "malicious_event_ids": [
+      "EVT-001629",
+      "EVT-001630",
+      "EVT-001633",
+      "EVT-001634"
+    ],
+    "first_malicious_timestamp": "2026-11-09T13:49:00Z",
+    "last_malicious_timestamp": "2026-11-09T13:57:00Z",
+    "expected_external_ips": [],
+    "expected_domains": [],
+    "expected_file_hashes": [],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-009",
+    "scenario": "suspicious_powershell",
+    "expected_classification": "Malware",
+    "victim_user": "synuser019",
+    "victim_host": "WS-SYN-007",
+    "malicious_event_ids": [
+      "EVT-000161",
+      "EVT-000162",
+      "EVT-000163"
+    ],
+    "first_malicious_timestamp": "2026-11-02T05:08:00Z",
+    "last_malicious_timestamp": "2026-11-02T05:09:15Z",
+    "expected_external_ips": [
+      "192.0.2.131"
+    ],
+    "expected_domains": [],
+    "expected_file_hashes": [],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-010",
+    "scenario": "suspicious_powershell",
+    "expected_classification": "Malware",
+    "victim_user": "synuser015",
+    "victim_host": "WS-SYN-025",
+    "malicious_event_ids": [
+      "EVT-003731",
+      "EVT-003732",
+      "EVT-003733"
+    ],
+    "first_malicious_timestamp": "2026-11-17T00:34:00Z",
+    "last_malicious_timestamp": "2026-11-17T00:35:15Z",
+    "expected_external_ips": [
+      "192.0.2.197"
+    ],
+    "expected_domains": [],
+    "expected_file_hashes": [],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-011",
+    "scenario": "unauthorized_access",
+    "expected_classification": "Unauthorized Access",
+    "victim_user": "synuser019",
+    "victim_host": "WS-SYN-023",
+    "malicious_event_ids": [
+      "EVT-004919",
+      "EVT-004920",
+      "EVT-004921",
+      "EVT-004922",
+      "EVT-004923",
+      "EVT-004925",
+      "EVT-004926",
+      "EVT-004927",
+      "EVT-004928"
+    ],
+    "first_malicious_timestamp": "2026-11-24T08:26:00Z",
+    "last_malicious_timestamp": "2026-11-24T08:31:20Z",
+    "expected_external_ips": [],
+    "expected_domains": [],
+    "expected_file_hashes": [],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-012",
+    "scenario": "unauthorized_access",
+    "expected_classification": "Unauthorized Access",
+    "victim_user": "synuser004",
+    "victim_host": "WS-SYN-016",
+    "malicious_event_ids": [
+      "EVT-001526",
+      "EVT-001527",
+      "EVT-001529",
+      "EVT-001530",
+      "EVT-001531",
+      "EVT-001532",
+      "EVT-001533",
+      "EVT-001534",
+      "EVT-001535"
+    ],
+    "first_malicious_timestamp": "2026-11-09T09:38:00Z",
+    "last_malicious_timestamp": "2026-11-09T09:43:20Z",
+    "expected_external_ips": [],
+    "expected_domains": [],
+    "expected_file_hashes": [],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-013",
+    "scenario": "suspicious_outbound",
+    "expected_classification": "Suspicious Network Activity",
+    "victim_user": "synuser052",
+    "victim_host": "WS-SYN-011",
+    "malicious_event_ids": [
+      "EVT-004522",
+      "EVT-004525",
+      "EVT-004526",
+      "EVT-004527",
+      "EVT-004528",
+      "EVT-004531",
+      "EVT-004532",
+      "EVT-004534",
+      "EVT-004535",
+      "EVT-004536",
+      "EVT-004538",
+      "EVT-004539",
+      "EVT-004540",
+      "EVT-004542",
+      "EVT-004545",
+      "EVT-004546",
+      "EVT-004547",
+      "EVT-004548",
+      "EVT-004550",
+      "EVT-004552",
+      "EVT-004553",
+      "EVT-004554",
+      "EVT-004555",
+      "EVT-004558",
+      "EVT-004559",
+      "EVT-004560",
+      "EVT-004561",
+      "EVT-004565",
+      "EVT-004567",
+      "EVT-004569",
+      "EVT-004572",
+      "EVT-004573",
+      "EVT-004575",
+      "EVT-004576",
+      "EVT-004577",
+      "EVT-004579",
+      "EVT-004581",
+      "EVT-004584",
+      "EVT-004585",
+      "EVT-004588",
+      "EVT-004589",
+      "EVT-004590",
+      "EVT-004591",
+      "EVT-004592",
+      "EVT-004593",
+      "EVT-004595",
+      "EVT-004596",
+      "EVT-004597",
+      "EVT-004600",
+      "EVT-004602",
+      "EVT-004603",
+      "EVT-004606",
+      "EVT-004609",
+      "EVT-004611",
+      "EVT-004613",
+      "EVT-004614",
+      "EVT-004616",
+      "EVT-004618",
+      "EVT-004619",
+      "EVT-004620",
+      "EVT-004621"
+    ],
+    "first_malicious_timestamp": "2026-11-21T05:11:00Z",
+    "last_malicious_timestamp": "2026-11-21T10:10:50Z",
+    "expected_external_ips": [
+      "192.0.2.196"
+    ],
+    "expected_domains": [
+      "update-check.example.invalid"
+    ],
+    "expected_file_hashes": [],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-014",
+    "scenario": "suspicious_outbound",
+    "expected_classification": "Suspicious Network Activity",
+    "victim_user": "synuser029",
+    "victim_host": "WS-SYN-018",
+    "malicious_event_ids": [
+      "EVT-004164",
+      "EVT-004167",
+      "EVT-004168",
+      "EVT-004169",
+      "EVT-004170",
+      "EVT-004173",
+      "EVT-004174",
+      "EVT-004175",
+      "EVT-004176",
+      "EVT-004178",
+      "EVT-004182",
+      "EVT-004185",
+      "EVT-004186",
+      "EVT-004188",
+      "EVT-004191",
+      "EVT-004193",
+      "EVT-004194",
+      "EVT-004195",
+      "EVT-004197",
+      "EVT-004199",
+      "EVT-004200",
+      "EVT-004201",
+      "EVT-004202",
+      "EVT-004203",
+      "EVT-004204",
+      "EVT-004206",
+      "EVT-004208",
+      "EVT-004211",
+      "EVT-004212",
+      "EVT-004214",
+      "EVT-004216",
+      "EVT-004217",
+      "EVT-004219",
+      "EVT-004221",
+      "EVT-004222",
+      "EVT-004225",
+      "EVT-004226",
+      "EVT-004228",
+      "EVT-004230",
+      "EVT-004232",
+      "EVT-004236",
+      "EVT-004237",
+      "EVT-004238",
+      "EVT-004243",
+      "EVT-004244",
+      "EVT-004246",
+      "EVT-004248",
+      "EVT-004250",
+      "EVT-004252",
+      "EVT-004254",
+      "EVT-004255",
+      "EVT-004257",
+      "EVT-004258",
+      "EVT-004261",
+      "EVT-004263",
+      "EVT-004265",
+      "EVT-004269",
+      "EVT-004270",
+      "EVT-004271",
+      "EVT-004273",
+      "EVT-004274"
+    ],
+    "first_malicious_timestamp": "2026-11-20T04:23:00Z",
+    "last_malicious_timestamp": "2026-11-20T09:23:09Z",
+    "expected_external_ips": [
+      "192.0.2.180"
+    ],
+    "expected_domains": [
+      "update-check.example.invalid"
+    ],
+    "expected_file_hashes": [],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-015",
+    "scenario": "data_exfiltration",
+    "expected_classification": "Possible Data Exfiltration",
+    "victim_user": "synuser032",
+    "victim_host": "WS-SYN-004",
+    "malicious_event_ids": [
+      "EVT-005252",
+      "EVT-005253",
+      "EVT-005254",
+      "EVT-005255"
+    ],
+    "first_malicious_timestamp": "2026-11-26T17:10:00Z",
+    "last_malicious_timestamp": "2026-11-26T17:28:56Z",
+    "expected_external_ips": [
+      "192.0.2.5"
+    ],
+    "expected_domains": [],
+    "expected_file_hashes": [
+      "048004a48c5ddc2c5fa50e9ad4946987491fd3f645f611525f7f8af50a5b333f"
+    ],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  },
+  {
+    "case_id": "INC-016",
+    "scenario": "data_exfiltration",
+    "expected_classification": "Possible Data Exfiltration",
+    "victim_user": "synuser039",
+    "victim_host": "WS-SYN-013",
+    "malicious_event_ids": [
+      "EVT-000889",
+      "EVT-000892",
+      "EVT-000893",
+      "EVT-000894"
+    ],
+    "first_malicious_timestamp": "2026-11-08T05:26:00Z",
+    "last_malicious_timestamp": "2026-11-08T05:47:34Z",
+    "expected_external_ips": [
+      "192.0.2.229"
+    ],
+    "expected_domains": [],
+    "expected_file_hashes": [
+      "d9a1509658c737b530d440daee522c24e787456761643c3be82942ee7354efab"
+    ],
+    "benign_internal_ips": [
+      "10.10.0.5"
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Runtime data: never commit real or uploaded evidence
+data/uploads/
+data/*.db
+reports/output/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
